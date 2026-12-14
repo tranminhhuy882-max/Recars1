@@ -1,0 +1,30 @@
+{
+  "name": "@recars/backend",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file=.env server.js",
+    "start": "node --env-file=.env server.js",
+    "seed": "node --env-file=.env scripts/seed.js",
+    "seed:cars20": "node --env-file=.env scripts/seedCars20.js",
+    "test:email": "node --env-file=.env --test --test-isolation=none tests/emailVerification.test.mjs",
+    "test:delivery": "node --test tests/bookingDelivery.test.mjs tests/deliveryPricing.test.mjs tests/bookingLicense.test.mjs tests/deliveryMap.test.mjs",
+    "test:chat": "node --test tests/chat.test.mjs",
+    "test:catalog": "node --test tests/carCatalog.test.mjs tests/carCatalog20.test.mjs",
+    "test:car-photos": "node --test tests/carPhotos.test.mjs tests/carIllustrations.test.mjs",
+    "test": "node --test tests/bookingDelivery.test.mjs tests/bookingLicense.test.mjs tests/deliveryPricing.test.mjs tests/deliveryMap.test.mjs tests/chat.test.mjs tests/carCatalog.test.mjs tests/carCatalog20.test.mjs tests/carPhotos.test.mjs tests/carIllustrations.test.mjs tests/payments.test.mjs",
+    "test:payments": "node --test tests/payments.test.mjs",
+    "images:install": "node --env-file=.env scripts/installCarIllustrations.js"
+  },
+  "dependencies": {
+    "@turf/boolean-point-in-polygon": "^7.4.0",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "mongoose": "^9.12.2",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.1",
+    "sepay-pg-node": "^1.0.0",
+    "sharp": "^0.35.5"
+  }
+}

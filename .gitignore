@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+.idea/
+test-results/
+playwright-report/
+.recars-accounts.txt
+*.local.txt
+backend/uploads/cars/*
+!backend/uploads/cars/.gitkeep
+
+# Cache do cong cu tao, khong phai ma nguon
+.vite/
+.vite-temp/
+*.tsbuildinfo

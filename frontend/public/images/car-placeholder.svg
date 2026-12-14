@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#17303b"/>
+  <g fill="none" stroke="#79bdcb" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M415 340v-56l45-72h280l45 72v56M415 284h370M448 340v30h42v-30m220 0v30h42v-30M445 312h42m226 0h42"/>
+  </g>
+  <text x="600" y="450" text-anchor="middle" fill="#dceef2" font-family="Arial,sans-serif" font-size="38">Chờ cập nhật ảnh</text>
+  <text x="600" y="500" text-anchor="middle" fill="#91b5c0" font-family="Arial,sans-serif" font-size="24">ReCars</text>
+</svg>

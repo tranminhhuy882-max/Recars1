@@ -1,0 +1,90 @@
+import { withCarIllustration } from '../../../shared/carIllustrations.mjs';
+import { catalogCars20 } from './carCatalog20.js';
+// Dữ liệu khởi tạo minh họa, lưu vào MongoDB; không tạo giao dịch thanh toán giả.
+const photo = (id) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=1200&q=85`;
+const baseCars = [
+  {
+    _id: 'santafe',
+    name: 'Hyundai Santa Fe',
+    brand: 'Hyundai',
+    type: 'SUV',
+    seats: 7,
+    price: 1200000,
+    fuel: 'Dầu diesel',
+    image: photo('photo-1589372248538-1d480ec6cfae'),
+    plate: '77A-123.45',
+  },
+  {
+    _id: 'porsche',
+    name: 'Porsche Panamera',
+    brand: 'Porsche',
+    type: 'Sedan',
+    seats: 4,
+    price: 3500000,
+    fuel: 'Xăng',
+    image: photo('photo-1503376780353-7e6692767b70'),
+    plate: '77A-234.56',
+  },
+  {
+    _id: 'mercedes',
+    name: 'Mercedes-AMG GT',
+    brand: 'Mercedes-Benz',
+    type: 'Thể thao',
+    seats: 2,
+    price: 3800000,
+    fuel: 'Xăng',
+    image: photo('photo-1618843479313-40f8afb4b4d8'),
+    plate: '77A-345.67',
+  },
+  {
+    _id: 'bmw',
+    name: 'BMW 320i',
+    brand: 'BMW',
+    type: 'Sedan',
+    seats: 5,
+    price: 1600000,
+    fuel: 'Xăng',
+    image: photo('photo-1555215695-3004980ad54e'),
+    plate: '77A-456.78',
+  },
+  {
+    _id: 'audi',
+    name: 'Audi R8',
+    brand: 'Audi',
+    type: 'Thể thao',
+    seats: 2,
+    price: 4000000,
+    fuel: 'Xăng',
+    image: photo('photo-1606664515524-ed2f786a0bd6'),
+    plate: '77A-567.89',
+  },
+  {
+    _id: 'suv',
+    name: 'Hyundai Tucson',
+    brand: 'Hyundai',
+    type: 'SUV',
+    seats: 5,
+    price: 1000000,
+    fuel: 'Xăng',
+    image: photo('photo-1643142315009-1e1dcd05a49b'),
+    plate: '77A-678.90',
+  },
+].map((car) => ({
+  ...car,
+  gear: 'Tự động',
+  location: 'Quy Nhơn',
+  modes: ['self', 'driver'],
+  active: true,
+  gallery: [car.image],
+}));
+export const cars = [...baseCars, ...catalogCars20].map(withCarIllustration);
+export const drivers = [
+  {
+    _id: 'd1',
+    name: 'Trần Quốc Huy',
+    phone: '0902223344',
+    license: 'B2-770012345678',
+    active: true,
+  },
+  { _id: 'd2', name: 'Lê Hoàng Nam', phone: '0913334455', license: 'D-770087654321', active: true },
+];
