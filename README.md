@@ -1,3 +1,6 @@
+<<<<<<< HEAD
+# Recars1
+=======
 # ReCars
 
 Ứng dụng thuê xe gồm React/Vite ở frontend, Express/Mongoose ở backend và MongoDB.
@@ -66,3 +69,4 @@ Frontend gọi `/api`; Vite chuyển tiếp đến backend cổng 5000. Nếu Wi
 
 Ứng dụng hiện dùng SePay Sandbox cho thanh toán thử, Geoapify cho địa chỉ/bản đồ/tuyến đường, Gemini cho chatbot và SMTP cho email.
 Đơn mới chờ thanh toán cọc tối đa 4 giờ. Giá và thông số có gắn dữ liệu mẫu cần được cập nhật theo xe thực tế.
+>>>>>>> main
