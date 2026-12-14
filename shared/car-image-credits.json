@@ -1,0 +1,262 @@
+[
+  {
+    "carId": "mercedes",
+    "image": "/api/car-images/e1d17f04-aa83-4cea-a250-2a2978ca25e2.webp",
+    "title": "File:Mercedes-AMG GT Black Series Front View 20240523.jpg",
+    "author": "4084470 0.smil",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT_Black_Series_Front_View_20240523.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "santafe",
+    "image": "/api/car-images/9da0a205-9a73-4c61-ab55-a32fa3beced3.webp",
+    "title": "File:2019 Hyundai Santa Fe front 1.21.19.jpg",
+    "author": "Kevauto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Hyundai_Santa_Fe_front_1.21.19.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "porsche",
+    "image": "/api/car-images/be6c34c0-4f8a-4313-973e-b34324f7d4d7.webp",
+    "title": "File:Porsche Panamera (front-side view).jpg",
+    "author": "Maksim Sidorov",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_Panamera_(front-side_view).jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "bmw",
+    "image": "/api/car-images/2ffd4907-fe14-473b-b078-2369617bd586.webp",
+    "title": "File:BMW 320i M Sport (G20) front.jpg",
+    "author": "Tokumeigakarinoaoshima",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BMW_320i_M_Sport_(G20)_front.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "suv",
+    "image": "/api/car-images/229885f6-5535-49a8-ad2d-f9ed97e314b6.webp",
+    "title": "File:2019 Hyundai Tucson Front-Side.jpg",
+    "author": "Ki hoon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Hyundai_Tucson_Front-Side.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "audi",
+    "image": "/api/car-images/f0ad28a6-c4c1-41e0-b1df-2fbaf23bb960.webp",
+    "title": "File:Audi R8 Front-view.JPG",
+    "author": "No machine-readable author provided. Luc106 assumed (based on copyright claims).",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Audi_R8_Front-view.JPG",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-hyundai-grand-i10",
+    "image": "/api/car-images/1aeaaf10-d6be-484d-b8d1-5550e9e864a4.webp",
+    "title": "File:Hyundai Grand i10 front view.jpg",
+    "author": "EurovisionNim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Grand_i10_front_view.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-kia-morning",
+    "image": "/api/car-images/da4db73a-c0a3-47fe-b400-33adfc7f06de.webp",
+    "title": "File:2018_Kia_Picanto_3_Automatic_1.2_Front.jpg",
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Kia_Picanto_3_Automatic_1.2_Front.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-suzuki-swift",
+    "image": "/api/car-images/3c46eb40-25f2-4156-a861-8b7e894e331f.webp",
+    "title": "File:Suzuki_Swift_(2024)_hybrid_DSC_6076.jpg",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Swift_(2024)_hybrid_DSC_6076.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-mazda2-hatchback",
+    "image": "/api/car-images/04493c59-5725-4e88-b6b9-7e922a87ac46.webp",
+    "title": "File:2019 Mazda2 Hatchback (front), Pasar Atom, North Surabaya.jpg",
+    "author": "Alex Neman",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Mazda2_Hatchback_(front),_Pasar_Atom,_North_Surabaya.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-toyota-veloz-cross",
+    "image": "/api/car-images/284e42ea-1717-4215-8f17-6a74806fe173.webp",
+    "title": "File:2025 Toyota Veloz Q HV CVT TSS Modellista front view.jpg",
+    "author": "Andra Febrian",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_Toyota_Veloz_Q_HV_CVT_TSS_Modellista_front_view.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-toyota-innova-cross",
+    "image": "/api/car-images/69055216-a469-41f3-9be2-37099846397b.webp",
+    "title": "File:2022 Toyota Kijang Innova Zenix V (Indonesia) front view.jpg",
+    "author": "Andra Febrian",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Toyota_Kijang_Innova_Zenix_V_(Indonesia)_front_view.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-ford-mustang",
+    "image": "/api/car-images/f6877875-a15e-43a8-8b8d-849fbf6d90a4.webp",
+    "title": "File:Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9234.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9234.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-kia-carnival",
+    "image": "/api/car-images/c37ac884-8a34-456e-8ac3-c4bea5e0b38d.webp",
+    "title": "File:20201013 Kia Carnival Front Side.jpg",
+    "author": "Ki hoon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20201013_Kia_Carnival_Front_Side.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-toyota-vios",
+    "image": "/api/car-images/1bf53632-a499-4301-b2f6-c2088abe2567.webp",
+    "title": "File:Toyota_Vios_1.5_VVT-i_G_(IV)_–_f_13032025.jpg",
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Toyota_Vios_1.5_VVT-i_G_(IV)_%E2%80%93_f_13032025.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-hyundai-accent",
+    "image": "/api/car-images/e3d24e29-591e-4188-8e50-5ed8c5245e74.webp",
+    "title": "File:2019_Hyundai_Accent_1.6L,_front_10.8.19.jpg",
+    "author": "Kevauto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Hyundai_Accent_1.6L,_front_10.8.19.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-honda-city",
+    "image": "/api/car-images/4f6bf3c6-35fb-4c97-99a6-d9b04a505927.webp",
+    "title": "File:Honda_City_1.5_i-VTEC_V_(VIII,_Facelift)_–_f_22032025.jpg",
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Honda_City_1.5_i-VTEC_V_(VIII,_Facelift)_%E2%80%93_f_22032025.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-toyota-camry",
+    "image": "/api/car-images/e53a0719-0d1f-4300-97f8-a294b0d8ece9.webp",
+    "title": "File:2018_Toyota_Camry_(ASV70R)_Ascent_sedan_(2018-08-27)_01.jpg",
+    "author": "EurovisionNim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Camry_(ASV70R)_Ascent_sedan_(2018-08-27)_01.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-kia-seltos",
+    "image": "/api/car-images/a8b1b275-1b28-45e3-baf6-da2bb70f6cca.webp",
+    "title": "File:Kia_Seltos_SP2_PE_Snow_White_Pearl_(17)_(cropped).jpg",
+    "author": "Damian B Oh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kia_Seltos_SP2_PE_Snow_White_Pearl_(17)_(cropped).jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-hyundai-creta",
+    "image": "/api/car-images/068552c2-e91a-4429-b1e5-185401cc2404.webp",
+    "title": "File:2024_Hyundai_Creta_1.5_MPi_SX(O)_(India)_front_view.png",
+    "author": "CARS WORLD Kannada",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Creta_1.5_MPi_SX(O)_(India)_front_view.png",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-toyota-corolla-cross",
+    "image": "/api/car-images/bb7eb543-89d3-4e55-8181-75c35afa564d.webp",
+    "title": "File:2023_Toyota_Corolla_Cross_XLE_4WD_in_Wind_Chill_Pearl,_front_left.jpg",
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Toyota_Corolla_Cross_XLE_4WD_in_Wind_Chill_Pearl,_front_left.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-mazda-cx5",
+    "image": "/api/car-images/a9e91a30-cc7f-4e63-be4b-b42cea29f278.webp",
+    "title": "File:2024_Mazda_CX-5_2.5_S_Select_in_Platinum_Quartz_Metallic,_front_right.jpg",
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Mazda_CX-5_2.5_S_Select_in_Platinum_Quartz_Metallic,_front_right.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-honda-crv",
+    "image": "/api/car-images/6197adae-387f-4171-8553-1445396bb4e8.webp",
+    "title": "File:Honda_CR-V_e-HEV_Elegance_AWD_(VI)_–_f_14072024.jpg",
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Honda_CR-V_e-HEV_Elegance_AWD_(VI)_%E2%80%93_f_14072024.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-mitsubishi-xpander",
+    "image": "/api/car-images/d9c3fb56-5252-44dc-bc50-01554510838e.webp",
+    "title": "File:2018_Mitsubishi_Xpander_Ultimate_1.5_NC1W_(20190623).jpg",
+    "author": "オーバードライブ83",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Mitsubishi_Xpander_Ultimate_1.5_NC1W_(20190623).jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-mazda3-sedan",
+    "image": "/api/car-images/1106100f-2722-4d01-903a-9191d0555eaf.webp",
+    "title": "File:Mazda3 SEDAN 20S L Package 2WD (5BA-BPFP) front.jpg",
+    "author": "Tokumeigakarinoaoshima",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mazda3_SEDAN_20S_L_Package_2WD_(5BA-BPFP)_front.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  },
+  {
+    "carId": "catalog-toyota-raize",
+    "image": "/api/car-images/1cc6820b-ace6-46f3-8acb-4139be2f7e67.webp",
+    "title": "File:Toyota Raize front side.jpg",
+    "author": "Ominae",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Toyota_Raize_front_side.jpg",
+    "changes": "Resized, metadata removed, converted to WebP."
+  }
+]

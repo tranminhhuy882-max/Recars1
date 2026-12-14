@@ -1,0 +1,29 @@
+{
+  "name": "recars",
+  "version": "0.0.0",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "engines": {
+    "node": ">=24.14.0 <25"
+  },
+  "scripts": {
+    "dev": "npm run dev -w frontend",
+    "dev:frontend": "npm run dev -w frontend",
+    "build": "npm run build -w frontend",
+    "preview": "npm run preview -w frontend",
+    "test:email": "npm --prefix backend run test:email",
+    "test:delivery": "npm --prefix backend run test:delivery",
+    "test:chat": "npm --prefix backend run test:chat",
+    "test:catalog": "npm --prefix backend run test:catalog",
+    "test:car-photos": "npm --prefix backend run test:car-photos",
+    "dev:backend": "npm --prefix backend run dev",
+    "start:backend": "npm --prefix backend start",
+    "seed": "npm --prefix backend run seed",
+    "seed:cars20": "npm --prefix backend run seed:cars20",
+    "images:install": "npm --prefix backend run images:install",
+    "test": "npm --prefix backend test",
+    "test:payments": "npm --prefix backend run test:payments"
+  }
+}

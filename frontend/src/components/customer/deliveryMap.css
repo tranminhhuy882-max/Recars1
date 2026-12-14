@@ -1,0 +1,26 @@
+.delivery-map { margin-block: 18px; min-width: 0; }
+.delivery-map-canvas { height: 360px; width: 100%; border: 1px solid var(--border); border-radius: 10px; z-index: 0; isolation: isolate; background: #e7eceb; font-family: inherit; }
+.delivery-map-search > .btn { margin-bottom: 12px; }
+.delivery-map-results { list-style: none; margin: 0 0 16px; padding: 0; max-height: 280px; overflow-y: auto; border: 1px solid var(--border); border-radius: 8px; background: var(--paper); }
+.delivery-map-results li + li { border-top: 1px solid var(--border); }
+.delivery-map-results button { display: block; width: 100%; text-align: left; padding: 12px; border: 0; color: var(--graphite); background: transparent; cursor: pointer; overflow-wrap: anywhere; }
+.delivery-map-results button:hover, .delivery-map-results button:focus-visible { background: var(--accent-soft); }
+.delivery-map-results strong { display: block; font-size: 13px; }
+.delivery-map-results span { display: block; font-size: 11px; color: var(--muted); margin-top: 5px; }
+.delivery-map-pin { background: transparent; border: 0; }
+.delivery-map-pin span { display: block; width: 28px; height: 28px; transform: translateY(3px) rotate(-45deg); border-radius: 50% 50% 50% 0; border: 3px solid white; box-shadow: 0 2px 6px #0006; background: #bc3e39; }
+.delivery-map-legend { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 11px; margin-top: 10px; color: var(--muted); }
+.delivery-map-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.delivery-map-legend i { display: inline-block; width: 12px; height: 12px; }
+.free-zone-key { background: #79c79d; border: 1px solid #3b8861; }
+.origin-key { background: #6c4ab5; border-radius: 50%; }
+.route-key { height: 4px !important; background: #1475ae; }
+.delivery-map-position { color: var(--accent); margin-top: 10px; }
+.delivery-map-coordinates { margin-top: 12px; }
+.delivery-map-coordinates summary { color: var(--accent); cursor: pointer; margin-bottom: 12px; }
+.delivery-map-canvas .leaflet-control-attribution { font-size: 9px; color: #333; background: #fffffff0; }
+.delivery-map-canvas .leaflet-control-attribution a { color: #075466; }
+.delivery-map-canvas .leaflet-bar a { color: #153c4a; background: #fff; }
+.delivery-map .text-link { border: 0; padding: 0; background: transparent; cursor: pointer; }
+.delivery-map button:disabled { opacity: .55; cursor: not-allowed; }
+@media (max-width: 600px) { .delivery-map-canvas { height: 300px; } .delivery-map-search input { font-size: 16px; } .delivery-address { padding: 14px; } }
